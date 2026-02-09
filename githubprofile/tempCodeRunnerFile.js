@@ -1,0 +1,1 @@
+user2.greet=user.greet;

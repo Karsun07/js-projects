@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./stylea.css">
+</head>
+<body >
+    <div class="container">
+        <h1>Astrology Insight</h1>
+        <form id="astrology">
+            <label for="name">First Name:</label>
+            <input type="text" id="name" >
+             <br><br>
+            <label for="surname">Surname:</label>
+            <input type="text" id="surname">
+            <br><br>
+            <label for="dob">Date of Birth(Day):</label>
+            <input type="text" id="dob" min="1" max="31">
+             <br><br>
+            <label for="month">Month:</label>
+            <input type="text" id="month" min="1" max="12">
+            <br><br>
+            <label for="year">Year:</label>
+            <input type="text" id="year" min="1900" max="2025">
+           
+             <input type="submit" value="Get Insights">
+        </form>
+        <div class="result" id="result"></div>
+    </div>
+    <script src="./indexa.js"></script>
+</body>
+</html>
